@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+<!-- Loading Screen -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="cake-animation">🎂</div>
+
+        <div class="fireworks">
+            <span>✨</span>
+            <span>🎆</span>
+            <span>✨</span>
+            <span>🎇</span>
+            <span>✨</span>
+            
+        </div>
+
+        <p>Loading Birthday Invitation...</p>
+
+    </div>
+
+</div>
+
+<!-- Floating Hearts -->
+
+<div class="hearts">
+<span>❤</span>
+<span>❤</span>
+<span>❤</span>
+<span>❤</span>
+<span>❤</span>
+</div>
+
+<!-- Floating Balloons -->
+
+<div class="balloons">
+
+<div class="balloon red"></div>
+<div class="balloon blue"></div>
+<div class="balloon yellow"></div>
+<div class="balloon green"></div>
+
+</div>
+
+<!-- Navigation -->
+
+<nav>
+
+<h2>🎉 Birthday Invitation</h2>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#location">Location</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+    <div class="overlay">
+
+        <h3>You're Invited!</h3>
+
+        <img id="profileSlideshow" src="images/denden1.jpg" class="profile">
+
+        <h1>ZYDEN'S</h1>
+
+        <h2>2nd Birthday Celebration</h2>
+
+        <p>
+            Our little one is growing up,
+            and we would be honored to celebrate
+            this special milestone with you.
+            Come and share this joyful day with our family.
+            See you at the party!
+        </p>
+
+       <a href="#" class="btn" onclick="openVideo()">
+    PLAY VIDEO
+</a>
+
+    </div>
+    <div id="videoModal" class="video-modal">
+
+    <div class="video-content">
+
+        <span class="close-video" onclick="closeVideo()">&times;</span>
+
+        <video id="inviteVideo" controls>
+            <source src="video/bonding.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- Countdown -->
+
+<section id="countdown">
+
+<h2>⏳ Countdown</h2>
+
+<div class="timer">
+
+<div>
+
+<h1 id="days">00</h1>
+
+<span>Days</span>
+
+</div>
+
+<div>
+
+<h1 id="hours">00</h1>
+
+<span>Hours</span>
+
+</div>
+
+<div>
+
+<h1 id="minutes">00</h1>
+
+<span>Minutes</span>
+
+</div>
+
+<div>
+
+<h1 id="seconds">00</h1>
+
+<span>Seconds</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2>About the Celebration</h2>
+
+<img id="aboutSlideshow" src="images/denden4.jpg" class="profile">
+
+<p>
+
+Get ready to swim, laugh, and celebrate! Join us for an exciting Pool Party as our little superstar turns 2. Bring your swimsuit and come enjoy a day full of fun, sunshine, and happiness! 🌊🎈
+
+</p>
+
+</section>
+
+<!-- Gallery -->
+
+<section id="gallery">
+
+<h2>Photo Gallery</h2>
+
+<div class="gallery">
+
+<img src="images/zyden1.jpg">
+
+<img src="images/churchdenden.jpg">
+
+<img src="images/fam1.jpg">
+
+</div>
+
+</section>
+
+<!-- Event Details -->
+
+<section class="details">
+
+<div class="card">
+
+<i class="fa-solid fa-calendar"></i>
+
+<h3>Date</h3>
+
+<p>September 22, 2026</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-clock"></i>
+
+<h3>Time</h3>
+
+<p>2:00 PM</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<h3>Venue</h3>
+
+<p>Davao City</p>
+
+</div>
+
+</section>
+
+<!-- Location -->
+
+<section id="location">
+
+<h2>Venue Location</h2>
+
+<a href="https://www.google.com/maps/place/Ambata+Family+Pool/@7.0856271,125.4513331,16.5z/data=!4m14!1m7!3m6!1s0x32f9110019dbb6bf:0x81fb62761d034593!2sAmbata+Family+Pool!8m2!3d7.0855188!4d125.4522512!16s%2Fg%2F11ywrkkhb0!3m5!1s0x32f9110019dbb6bf:0x81fb62761d034593!8m2!3d7.0855188!4d125.4522512!16s%2Fg%2F11ywrkkhb0?entry=ttu&g_ep=EgoyMDI2MDcyMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn">
+
+View Google Map
+
+</a>
+
+</section>
+
+<!-- RSVP -->
+
+<section class="rsvp">
+
+<h2>Will You Join Us?</h2>
+
+<p>Please confirm your attendance.</p>
+
+<a href="#" class="btn" onclick="openRSVP()">
+    CONFIRM NOW
+</a>
+
+<div id="rsvpModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeRSVP()">&times;</span>
+
+        <h2> Confirmation</h2>
+
+        <input type="text" placeholder="Your Name">
+
+        <input type="number" placeholder="Number of Guests">
+
+        <div class="buttons">
+
+            <button class="yes" onclick="alert('Thank you for confirming! 🎉')">
+                ✅ Yes, I'll Attend
+            </button>
+
+            <button class="no" onclick="alert('Thank you for letting us know.')">
+                ❌ Sorry, I Can't Attend
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- Music -->
+
+<audio id="music" loop>
+    <source src="audio/birtday.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.onload = function () {
+    const music = document.getElementById("music");
+
+    music.play().catch(function(err) {
+        console.log("Autoplay blocked:", err);
+    });
+};
+</script>
+
+<button id="musicBtn">
+    <i id="musicIcon" class="fa-solid fa-music"></i>
+</button>
+
+<!-- Footer -->
+
+<footer>
+
+Made with ❤️ for our little birthday celebrant.
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
